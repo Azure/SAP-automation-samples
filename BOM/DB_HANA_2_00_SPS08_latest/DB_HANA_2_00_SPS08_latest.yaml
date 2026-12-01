@@ -33,35 +33,35 @@ materials:
       path:                                  download_basket
       url:                                   https://softwaredownloads.sap.com/file/0020000000718802026
 
-    - name:                                  "Revision 2.00.089.5 (SPS08) for HANA DB 2.0"
-      archive:                               IMDB_SERVER20_089_5-80002031.SAR
-      checksum:                              67ae8cd82c7f1dcddb5c0c8c7cc5a856a14594a0a15e7eda1bc08e26ed94e01d
+    - name:                                  "Revision 2.00.089.6 (SPS08) for HANA DB 2.0"
+      archive:                               IMDB_SERVER20_089_6-80002031.SAR
+      checksum:                              2343f9e459d1befbc04ed9aabe346f85496353bf09455c81408d468e829a46c6
       extract:                               true
       extractDir:                            CD_HDBSERVER
       creates:                               SIGNATURE.SMF
       path:                                  download_basket
-      url:                                   https://softwaredownloads.sap.com/file/0020000000779662026
+      url:                                   https://softwaredownloads.sap.com/file/0020000000977702026
 
-    - name:                                  "SAP HANA AFL Rev 89.500 only for HANA 2.0 Rev 89.05"
-      archive:                               IMDB_AFL20_089P_500-80001894.SAR
-      checksum:                              ddd27061cece10825e871fe32d9881b5c0aa383a983b8618be86d85cf8f00209
+    - name:                                  "SAP HANA AFL Rev 89.600 only for HANA 2.0 Rev 89.06"
+      archive:                               IMDB_AFL20_089P_600-80001894.SAR
+      checksum:                              559a7e07df7ceb5667e656529ed20c8f876533d84fdec5c1497a6219e6ce0940
       extract:                               true
       extractDir:                            CD_HDBSERVER/COMPONENTS
       creates:                               COMPONENTS/SAP_HANA_AFL/packages
-      url:                                   https://softwaredownloads.sap.com/file/0020000000779452026
+      url:                                   https://softwaredownloads.sap.com/file/0020000000977232026
 
-    - name:                                  "LCAPPS for HANA 2.0 Rev 89.05 Build 101.25 PL 001"
-      archive:                               IMDB_LCAPPS_2089P_500-20010426.SAR
-      checksum:                              27b19c53756b91eb380e5b29746abf0db8eb21a0316da8ff1a26e572726846d0
-      url:                                   https://softwaredownloads.sap.com/file/0020000000779422026
+    - name:                                  "LCAPPS for HANA 2.0 Rev 89.06 Build 101.25 PL 001"
+      archive:                               IMDB_LCAPPS_2089P_600-20010426.SAR
+      checksum:                              df5883f6fff86cb589f879821c90cb36a61cc9ea679a89dbdcc9dad6593c48db
+      url:                                   https://softwaredownloads.sap.com/file/0020000000977272026
       extract:                               True
       extractDir:                            CD_HDBSERVER/COMPONENTS
       creates:                               COMPONENTS/SAP_HANA_LCAPPS/packages
 
-    - name:                                  "VCH AFL 2023 Rev 89.500 only for HANA 2.0 Rev 89.05"
-      archive:                               VCH202300_2089P_500-70007416.SAR
-      checksum:                              037202bc61d8864cbadf1c65289507bb2b14a22996e6fd62f08760c39fe6142f
-      url:                                   https://softwaredownloads.sap.com/file/0020000000779192026
+    - name:                                  "VCH AFL 2023 Rev 89.600 only for HANA 2.0 Rev 89.06"
+      archive:                               VCH202300_2089P_600-70007416.SAR
+      checksum:                              d69da3a712f8c14a4134d537d7a74b50ed86b948cee2d597c944c4fabf5ddba2
+      url:                                   https://softwaredownloads.sap.com/file/0020000000977482026
       extract:                               true
       extractDir:                            CD_HDBSERVER/COMPONENTS
       creates:                               COMPONENTS/VCH_AFL_2023/packages
