@@ -7,24 +7,24 @@ version:                                     1
 materials:
 
   media:
-    - name:                                  "DB2 Software"
-      archive:                               51055306.ZIP
-      checksum:                              756713a7229e432f2aeb3be6376720b5fe1d25760a95f8a2b28f1336eaa660a0
+    - name:                                  "DB2 FOR LUW 12.1 MP6 FP0 SAP2 LINUX x86_64"
+      archive:                               519118100000000039.ZIP
+      checksum:                              7f04a0a3187d0d05d83ab02148e49e0a174e444a016a01e1833f7c589af8c3cc
       extract:                               true
       extractDir:                            sapdb2_software/db2server
       path:                                  download_basket
       download:                              true
-      url:                                   https://softwaredownloads.sap.com/file/0030000000137852022                       #Not all S-users have permissions to download the DB2 software.
+      url:                                   https://softwaredownloads.sap.com/file/0030000001119912026                       #Not all S-users have permissions to download the DB2 software.
 
-    - name:                                  "DB2 FOR LUW 12.1 MP2 FP0 Client"
-      archive:                               51058884.ZIP
-      checksum:                              cf76d50ae9b7840bdd5ef37a32a874ddd77a524c1d3d7564d2a9781037f33db1
+    - name:                                  "DB2 FOR LUW 12.1 MP6 FP0 SAP2 Client"
+      archive:                               519118100000000041.ZIP
+      checksum:                              0433afc17870681bc95f0b7ed5bff9b2d84d4d400df340b3b5059b60dcd9eeec
       extract:                               true
       download:                              true
       extractDir:                            sapdb2_software/db2client
       path:                                  download_basket
       #creates:                              SIGNATURE.SMF
-      url:                                   https://softwaredownloads.sap.com/file/0030000000660702025                       #Not all S-users have permissions to download the DB2 software.
+      url:                                   https://softwaredownloads.sap.com/file/0030000001119712026                      #Not all S-users have permissions to download the DB2 software.
 
 
 
