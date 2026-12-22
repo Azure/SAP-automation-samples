@@ -23,15 +23,15 @@ materials:
       path:                                  downloads
       url:                                   https://softwaredownloads.sap.com/file/0020000000488622025
 
-    # HANA Client v2.29
-    - name:                                  "SAP HANA CLIENT Version 2.29; OS: Linux on x86_64 64bit"
-      archive:                               IMDB_CLIENT20_029_27-80002082.SAR
-      checksum:                              3b8d9a3eb3f0df052687bed39257958bc7f96997c3bd13413a773705e3eaa535
+    # HANA Client v2.31
+    - name:                                  "SAP HANA CLIENT Version 2.31; OS: Linux on x86_64 64bit"
+      archive:                               IMDB_CLIENT20_031_22-80002082.SAR
+      checksum:                              8e5c75e1071117735e96d3720d44e84c0f0ccb238ac64521d8b4cce4dce46dd6
       extract:                               true
       extractDir:                            CD_HDBCLIENT
       creates:                               SIGNATURE.SMF
       path:                                  download_basket
-      url:                                   https://softwaredownloads.sap.com/file/0020000000718802026
+      url:                                   https://softwaredownloads.sap.com/file/0020000001121372026
 
     - name:                                  "Revision 2.00.089.6 (SPS08) for HANA DB 2.0"
       archive:                               IMDB_SERVER20_089_6-80002031.SAR

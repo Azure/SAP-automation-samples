@@ -23,49 +23,50 @@ materials:
       path:                                  downloads
       url:                                   https://softwaredownloads.sap.com/file/0020000000098642022
 
-    # HANA Client v2.13
-    - name:                                  "SAP HANA CLIENT Version 2.13"
-      archive:                               IMDB_CLIENT20_013_22-80002082.SAR
-      checksum:                              5e16ba25d28420fcf7814c7aa3fe33e51ad33951e4d93f77d3e0e297d2f6fc0c
+    # HANA Client v2.31
+    - name:                                  "SAP HANA CLIENT Version 2.31; OS: Linux on x86_64 64bit"
+      archive:                               IMDB_CLIENT20_031_22-80002082.SAR
+      checksum:                              8e5c75e1071117735e96d3720d44e84c0f0ccb238ac64521d8b4cce4dce46dd6
       extract:                               true
       extractDir:                            CD_HDBCLIENT
       creates:                               SIGNATURE.SMF
       path:                                  download_basket
-      url:                                   https://softwaredownloads.sap.com/file/0020000000919882022
+      url:                                   https://softwaredownloads.sap.com/file/0020000001121372026
 
     # v2_00_079 Revision 2.00.079.11 (SPS07) for HANA DB 2.0
-    - name:                                  "SAP HANA 2 SPS07 Revision 079.11 for HANA DB 2.0"
-      archive:                               IMDB_SERVER20_079_11-80002031.SAR
-      checksum:                              41935a4da09c155b05e5933305f6a820dcd5caca2fe2e0d51c1d108002890344
+    - name:                                  "SAP HANA 2 SPS07 Revision 079.12 for HANA DB 2.0"
+      archive:                               IMDB_SERVER20_079_12-80002031.SAR
+      checksum:                              09f6e5d9de8a06402541a65d6cc9ea83260bf844e696293fee27a854a70d3e51
       extract:                               true
       extractDir:                            CD_HDBSERVER
       creates:                               SIGNATURE.SMF
       path:                                  download_basket
-      url:                                   https://softwaredownloads.sap.com/file/0020000000785022026
+      url:                                   https://softwaredownloads.sap.com/file/0020000001080792026
 
-    - name:                                  "SAP HANA AFL Rev 79.900 only for HANA 2.0 Rev 79.11"
-      archive:                               IMDB_AFL20_079P_1100-80001894.SAR
-      checksum:                              b73593a409a962f64c8bc0688f0181ae679a90ede7bffe5c1879ae5bbfe72937
+    - name:                                  "SAP HANA AFL Rev 79.1200 only for HANA 2.0 Rev 79.12"
+      archive:                               IMDB_AFL20_079P_1200-80001894.SAR
+      checksum:                              b40cc043418c0f7a03fa9b86f9cf0d997800ac6b425272f30f8b9179557eb526
       extract:                               true
       extractDir:                            CD_HDBSERVER/COMPONENTS
       creates:                               COMPONENTS/SAP_HANA_AFL/packages
-      url:                                   https://softwaredownloads.sap.com/file/0020000000784702026
+      url:                                   https://softwaredownloads.sap.com/file/0020000001080682026
 
-    - name:                                  "LCAPPS for HANA 2.0 Rev 79.09 Build 101.24 PL 004"
-      archive:                               IMDB_LCAPPS_2079P_1100-20010426.SAR
-      checksum:                              4cfc885f4da213c97647e45d72ee24c3bed353c60de54b561d294324f200e018
+
+    - name:                                  "LCAPPS for HANA 2.0 Rev 79.1200 Build 101.24 PL 004"
+      archive:                               IMDB_LCAPPS_2079P_1200-20010426.SAR
+      checksum:                              a53f2091884442f98a84b20eca19201cdf1abd596e265582456946355532a32b
       extract:                               true
       extractDir:                            CD_HDBSERVER/COMPONENTS
       creates:                               COMPONENTS/SAP_HANA_LCAPPS/packages
-      url:                                   https://softwaredownloads.sap.com/file/0020000000784692026
+      url:                                   https://softwaredownloads.sap.com/file/0020000001080582026
 
-    - name:                                  "VCH AFL 2021 Rev 79.1100 only for HANA 2.0 Rev 79.11"
-      archive:                               VCH202100_2079P_1100-70006349.SAR
-      checksum:                              e706d890646c62117c1586bdef855950e22ecfd62f3eda9c69ff1d9bf87e569d
+    - name:                                  "VCH AFL 2021 Rev 79.1200 only for HANA 2.0 Rev 79.12"
+      archive:                               VCH202100_2079P_1200-70006349.SAR
+      checksum:                              20b210226fc8cf8bf3fb45f1c77eff362078727fe7c401ff01052c43b7ad57a7
       extract:                               true
       extractDir:                            CD_HDBSERVER/COMPONENTS
       creates:                               COMPONENTS/VCH_AFL_2021/packages
-      url:                                   https://softwaredownloads.sap.com/file/0020000000784612026
+      url:                                   https://softwaredownloads.sap.com/file/0020000001080652026
 
     - name:                                 "SAP HOST AGENT 7.22 SP69 ; OS: Linux on x86_64 64bit"
       archive:                              SAPHOSTAGENT69_69-80004822.SAR
